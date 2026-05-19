@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Portfolio - Ibtissam Bouhouch</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background:#fff;
+      color:#333;
+      line-height:1.6;
+    }
+
+    nav{
+      background:#ffb6c1;
+      padding:15px;
+      text-align:center;
+      position:fixed;
+      width:100%;
+      top:0;
+      box-shadow:0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      margin:0 15px;
+      font-weight:bold;
+      transition:0.3s;
+    }
+
+    nav a:hover{
+      color:#ff69b4;
+    }
+
+    header{
+      height:100vh;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      background:linear-gradient(to bottom right,#ffffff,#ffdce6);
+      padding:20px;
+    }
+
+    header h1{
+      font-size:60px;
+      color:#ff69b4;
+      margin-bottom:10px;
+    }
+
+    header p{
+      font-size:22px;
+      color:#555;
+    }
+
+    .btn{
+      display:inline-block;
+      margin-top:25px;
+      padding:12px 25px;
+      background:#ff69b4;
+      color:white;
+      text-decoration:none;
+      border-radius:30px;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#ff1493;
+    }
+
+    section{
+      padding:90px 10%;
+    }
+
+    h2{
+      color:#ff69b4;
+      margin-bottom:25px;
+      font-size:35px;
+      text-align:center;
+    }
+
+    .card{
+      background:white;
+      padding:25px;
+      margin-bottom:25px;
+      border-radius:20px;
+      box-shadow:0 5px 15px rgba(0,0,0,0.08);
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-5px);
+    }
+
+    ul{
+      margin-left:20px;
+    }
+
+    li{
+      margin-bottom:10px;
+    }
+
+    footer{
+      background:#ffb6c1;
+      color:white;
+      text-align:center;
+      padding:20px;
+      margin-top:40px;
+    }
+
+    .contact p{
+      margin-bottom:10px;
+      font-size:18px;
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <nav>
+    <a href="#about">À propos</a>
+    <a href="#education">Éducation</a>
+    <a href="#skills">Compétences</a>
+    <a href="#languages">Langues</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <header>
+    <h1>Ibtissam Bouhouch</h1>
+
+    <p>Étudiante | Portfolio Personnel</p>
+
+    <a href="#contact" class="btn">
+      Me contacter
+    </a>
+  </header>
+
+  <section id="about">
+    <h2>À propos</h2>
+
+    <div class="card">
+      <p>
+        Bonjour ! Je suis Ibtissam Bouhouch.
+        Passionnée par l’apprentissage, le travail d’équipe
+        et le développement personnel.
+      </p>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>Éducation</h2>
+
+    <div class="card">
+      <p>
+        Je suis titulaire d'un baccalauréat
+        en sciences de gestion comptable.
+      </p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Compétences</h2>
+
+    <div class="card">
+      <ul>
+        <li>Microsoft Word</li>
+        <li>PowerPoint</li>
+        <li>Bonne communication</li>
+        <li>Travail d'équipe</li>
+        <li>Organisation et gestion du temps</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="languages">
+    <h2>Langues</h2>
+
+    <div class="card">
+      <ul>
+        <li>Français : B2</li>
+        <li>English : B1</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="interests">
+    <h2>Intérêts</h2>
+
+    <div class="card">
+      <ul>
+        <li>Lecture</li>
+        <li>Travail en équipe</li>
+        <li>Photographie</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Mes Contacts</h2>
+
+    <div class="card">
+      <p><strong>Téléphone :</strong> 0631518035</p>
+
+      <p><strong>Email :</strong>
+        ibtissambouhouch4@gmail.com
+      </p>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 - Portfolio Ibtissam Bouhouch
+  </footer>
+
+</body>
+
+</html>
